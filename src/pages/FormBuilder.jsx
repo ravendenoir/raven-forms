@@ -34,6 +34,7 @@ const MAILCHIMP_ACCOUNTS = [
   { value: '', label: 'Default' },
   { value: 'raven', label: 'Raven' },
   { value: 'regina', label: 'Regina' },
+  { value: 'ebonygrace', label: 'Ebony Grace' },
 ]
 
 const FIELD_TYPES = [
